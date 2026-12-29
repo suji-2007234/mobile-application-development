@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Business Management</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div>
+        <h1>Smart Business Management</h1>
+        <p>Mobile Responsive Business Application</p>
+    </div>
+</header>
+
+<nav class="navbar">
+
+    <button class="nav-btn active" data-section="dashboard">
+        📊 Dashboard
+    </button>
+
+    <button class="nav-btn" data-section="analytics">
+        📈 Analytics
+    </button>
+
+    <button class="nav-btn" data-section="finance">
+        💰 Finance
+    </button>
+
+    <button class="nav-btn" data-section="customers">
+        👥 Customers
+    </button>
+
+    <button class="nav-btn" data-section="inventory">
+        📦 Inventory
+    </button>
+
+</nav>
+
+
+<main>
+
+<!-- DASHBOARD -->
+
+<section id="dashboard" class="section active">
+
+    <h2>Business Dashboard</h2>
+
+    <div class="stats">
+
+        <div class="stat-card">
+            <span>💵</span>
+            <h3>Total Sales</h3>
+            <strong id="salesAmount">₹85,000</strong>
+        </div>
+
+        <div class="stat-card">
+            <span>💸</span>
+            <h3>Expenses</h3>
+            <strong id="expenseAmount">₹32,000</strong>
+        </div>
+
+        <div class="stat-card">
+            <span>📈</span>
+            <h3>Profit</h3>
+            <strong id="profitAmount">₹53,000</strong>
+        </div>
+
+        <div class="stat-card">
+            <span>👥</span>
+            <h3>Customers</h3>
+            <strong id="customerCount">48</strong>
+        </div>
+
+    </div>
+
+
+    <div class="dashboard-grid">
+
+        <div class="panel">
+
+            <h2>🔔 Notifications</h2>
+
+            <div class="notification">
+                <b>New Customer</b>
+                <p>5 new customers registered today.</p>
+            </div>
+
+            <div class="notification">
+                <b>Low Stock</b>
+                <p>3 products are running low in stock.</p>
+            </div>
+
+            <div class="notification">
+                <b>Payment Received</b>
+                <p>₹15,000 payment received.</p>
+            </div>
+
+        </div>
+
+
+        <div class="panel">
+
+            <h2>⚡ Quick Actions</h2>
+
+            <div class="quick-actions">
+
+                <button onclick="showSection('customers')">
+                    ➕ Add Customer
+                </button>
+
+                <button onclick="showSection('inventory')">
+                    📦 Manage Inventory
+                </button>
+
+                <button onclick="showSection('finance')">
+                    💰 Finance
+                </button>
+
+                <button onclick="showSection('analytics')">
+                    📊 View Analytics
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ANALYTICS -->
+
+<section id="analytics" class="section">
+
+    <h2>Business Analytics</h2>
+
+    <div class="analytics-card">
+
+        <h3>Monthly Sales</h3>
+
+        <div class="bar-chart">
+
+            <div>
+                <span>Jan</span>
+                <div class="bar" style="height:45%"></div>
+            </div>
+
+            <div>
+                <span>Feb</span>
+                <div class="bar" style="height:60%"></div>
+            </div>
+
+            <div>
+                <span>Mar</span>
+                <div class="bar" style="height:75%"></div>
+            </div>
+
+            <div>
+                <span>Apr</span>
+                <div class="bar" style="height:55%"></div>
+            </div>
+
+            <div>
+                <span>May</span>
+                <div class="bar" style="height:90%"></div>
+            </div>
+
+            <div>
+                <span>Jun</span>
+                <div class="bar" style="height:70%"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="analytics-grid">
+
+        <div class="info-card">
+            <h3>Sales Growth</h3>
+            <strong>+18%</strong>
+            <p>Compared with last month</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Customer Growth</h3>
+            <strong>+12%</strong>
+            <p>New customer growth</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Profit Margin</h3>
+            <strong>62%</strong>
+            <p>Current profit margin</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FINANCE -->
+
+<section id="finance" class="section">
+
+    <h2>Finance Management</h2>
+
+    <div class="finance-grid">
+
+        <div class="finance-card income">
+            <h3>Total Income</h3>
+            <strong>₹85,000</strong>
+        </div>
+
+        <div class="finance-card expense">
+            <h3>Total Expense</h3>
+            <strong>₹32,000</strong>
+        </div>
+
+        <div class="finance-card profit">
+            <h3>Net Profit</h3>
+            <strong>₹53,000</strong>
+        </div>
+
+    </div>
+
+
+    <div class="panel">
+
+        <h2>Recent Transactions</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Description</th>
+                    <th>Amount</th>
+                    <th>Type</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>03 Sep</td>
+                    <td>Product Sale</td>
+                    <td>₹15,000</td>
+                    <td class="income-text">Income</td>
+                </tr>
+
+                <tr>
+                    <td>02 Sep</td>
+                    <td>Office Rent</td>
+                    <td>₹8,000</td>
+                    <td class="expense-text">Expense</td>
+                </tr>
+
+                <tr>
+                    <td>01 Sep</td>
+                    <td>Product Sale</td>
+                    <td>₹20,000</td>
+                    <td class="income-text">Income</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+<!-- CUSTOMERS -->
+
+<section id="customers" class="section">
+
+    <h2>Customer Management</h2>
+
+    <div class="form-box">
+
+        <input type="text" id="customerName"
+               placeholder="Customer Name">
+
+        <input type="tel" id="customerPhone"
+               placeholder="Phone Number">
+
+        <input type="email" id="customerEmail"
+               placeholder="Email Address">
+
+        <button onclick="addCustomer()">
+            ➕ Add Customer
+        </button>
+
+    </div>
+
+
+    <div class="panel">
+
+        <h2>Customer List</h2>
+
+        <div id="customerList">
+
+            <div class="customer">
+                <div>
+                    <h3>Arun Kumar</h3>
+                    <p>9876543210</p>
+                    <small>arun@gmail.com</small>
+                </div>
+
+                <button onclick="deleteCustomer(this)">
+                    🗑️
+                </button>
+            </div>
+
+
+            <div class="customer">
+
+                <div>
+                    <h3>Priya</h3>
+                    <p>9876501234</p>
+                    <small>priya@gmail.com</small>
+                </div>
+
+                <button onclick="deleteCustomer(this)">
+                    🗑️
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- INVENTORY -->
+
+<section id="inventory" class="section">
+
+    <h2>Inventory Management</h2>
+
+    <div class="form-box">
+
+        <input type="text" id="productName"
+               placeholder="Product Name">
+
+        <input type="number" id="productStock"
+               placeholder="Stock Quantity">
+
+        <input type="number" id="productPrice"
+               placeholder="Price">
+
+        <button onclick="addProduct()">
+            ➕ Add Product
+        </button>
+
+    </div>
+
+
+    <div class="panel">
+
+        <h2>Product Inventory</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Product</th>
+                    <th>Stock</th>
+                    <th>Price</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="inventoryList">
+
+                <tr>
+                    <td>Laptop</td>
+                    <td>25</td>
+                    <td>₹50,000</td>
+                    <td class="stock-good">Available</td>
+                    <td>
+                        <button onclick="deleteProduct(this)">
+                            🗑️
+                        </button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Keyboard</td>
+                    <td>8</td>
+                    <td>₹1,200</td>
+                    <td class="stock-low">Low Stock</td>
+                    <td>
+                        <button onclick="deleteProduct(this)">
+                            🗑️
+                        </button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Mouse</td>
+                    <td>30</td>
+                    <td>₹700</td>
+                    <td class="stock-good">Available</td>
+                    <td>
+                        <button onclick="deleteProduct(this)">
+                            🗑️
+                        </button>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<footer>
+
+    <p>© 2026 Smart Business Management | Mobile Responsive Application</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
